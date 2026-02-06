@@ -1,0 +1,694 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		49073F332BFFCE2E002CE9D4 /* UserData.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 49073F312BFFCE2E002CE9D4 /* UserData.xcdatamodeld */; };
+		49073F392BFFD023002CE9D4 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49073F382BFFD023002CE9D4 /* PersistenceController.swift */; };
+		491A9D5F2BC4E165000BE90B /* KeychainSwift.swift in Sources */ = {isa = PBXBuildFile; fileRef = 491A9D5E2BC4E165000BE90B /* KeychainSwift.swift */; };
+		493053652BB65FC10090BDF1 /* DexcomAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 493053642BB65FC10090BDF1 /* DexcomAPI.swift */; };
+		49AB52032B716D70002531A8 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49AB52022B716D70002531A8 /* DataManager.swift */; };
+		49AB52052B71AA8A002531A8 /* LogManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49AB52042B71AA8A002531A8 /* LogManager.swift */; };
+		49AB52092B7284D4002531A8 /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49AB52082B7284D4002531A8 /* Utils.swift */; };
+		49C29E9A2B699A130044F87C /* BluetoothManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C29E992B699A130044F87C /* BluetoothManager.swift */; };
+		49C546A52BC6D27E00A980B1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C546A42BC6D27E00A980B1 /* SettingsView.swift */; };
+		49C546A72BC6D36400A980B1 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C546A62BC6D36400A980B1 /* HomeView.swift */; };
+		49C546AB2BC6D57700A980B1 /* LogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C546AA2BC6D57700A980B1 /* LogView.swift */; };
+		49C546AD2BC8BE1800A980B1 /* AlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C546AC2BC8BE1800A980B1 /* AlertsView.swift */; };
+		49E763542C002B3E00FF1B9F /* WatchDataLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49E763532C002B3E00FF1B9F /* WatchDataLogView.swift */; };
+		49E763562C002F3400FF1B9F /* DataFetchHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49E763552C002F3400FF1B9F /* DataFetchHelpers.swift */; };
+		49EB45842B69967800F89C0D /* CanaryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49EB45832B69967800F89C0D /* CanaryApp.swift */; };
+		49EB45862B69967800F89C0D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49EB45852B69967800F89C0D /* ContentView.swift */; };
+		49EB45882B69967800F89C0D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 49EB45872B69967800F89C0D /* Assets.xcassets */; };
+		49EB458B2B69967800F89C0D /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 49EB458A2B69967800F89C0D /* Preview Assets.xcassets */; };
+		49EB45952B69967900F89C0D /* CanaryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49EB45942B69967900F89C0D /* CanaryTests.swift */; };
+		49EB459F2B69967900F89C0D /* CanaryUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49EB459E2B69967900F89C0D /* CanaryUITests.swift */; };
+		49EB45A12B69967900F89C0D /* CanaryUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49EB45A02B69967900F89C0D /* CanaryUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		49EB45912B69967900F89C0D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 49EB45782B69967800F89C0D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 49EB457F2B69967800F89C0D;
+			remoteInfo = Canary;
+		};
+		49EB459B2B69967900F89C0D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 49EB45782B69967800F89C0D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 49EB457F2B69967800F89C0D;
+			remoteInfo = Canary;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		49073F322BFFCE2E002CE9D4 /* UserData.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = UserData.xcdatamodel; sourceTree = "<group>"; };
+		49073F382BFFD023002CE9D4 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		491A9D5E2BC4E165000BE90B /* KeychainSwift.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainSwift.swift; sourceTree = "<group>"; };
+		493053642BB65FC10090BDF1 /* DexcomAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DexcomAPI.swift; sourceTree = "<group>"; };
+		49AB52022B716D70002531A8 /* DataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		49AB52042B71AA8A002531A8 /* LogManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogManager.swift; sourceTree = "<group>"; };
+		49AB52082B7284D4002531A8 /* Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utils.swift; sourceTree = "<group>"; };
+		49C29E992B699A130044F87C /* BluetoothManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothManager.swift; sourceTree = "<group>"; };
+		49C29E9B2B69A1BA0044F87C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		49C546A42BC6D27E00A980B1 /* SettingsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		49C546A62BC6D36400A980B1 /* HomeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		49C546AA2BC6D57700A980B1 /* LogView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LogView.swift; sourceTree = "<group>"; };
+		49C546AC2BC8BE1800A980B1 /* AlertsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AlertsView.swift; sourceTree = "<group>"; };
+		49E763532C002B3E00FF1B9F /* WatchDataLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchDataLogView.swift; sourceTree = "<group>"; };
+		49E763552C002F3400FF1B9F /* DataFetchHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataFetchHelpers.swift; sourceTree = "<group>"; };
+		49EB45802B69967800F89C0D /* Canary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Canary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		49EB45832B69967800F89C0D /* CanaryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanaryApp.swift; sourceTree = "<group>"; };
+		49EB45852B69967800F89C0D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		49EB45872B69967800F89C0D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		49EB458A2B69967800F89C0D /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		49EB45902B69967900F89C0D /* CanaryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CanaryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		49EB45942B69967900F89C0D /* CanaryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanaryTests.swift; sourceTree = "<group>"; };
+		49EB459A2B69967900F89C0D /* CanaryUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CanaryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		49EB459E2B69967900F89C0D /* CanaryUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanaryUITests.swift; sourceTree = "<group>"; };
+		49EB45A02B69967900F89C0D /* CanaryUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CanaryUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		49EB457D2B69967800F89C0D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49EB458D2B69967900F89C0D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49EB45972B69967900F89C0D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		49C546A32BC6D24C00A980B1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				49C546AC2BC8BE1800A980B1 /* AlertsView.swift */,
+				49C546AA2BC6D57700A980B1 /* LogView.swift */,
+				49C546A62BC6D36400A980B1 /* HomeView.swift */,
+				49C546A42BC6D27E00A980B1 /* SettingsView.swift */,
+				49E763532C002B3E00FF1B9F /* WatchDataLogView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		49EB45772B69967800F89C0D = {
+			isa = PBXGroup;
+			children = (
+				49EB45822B69967800F89C0D /* Canary */,
+				49EB45932B69967900F89C0D /* CanaryTests */,
+				49EB459D2B69967900F89C0D /* CanaryUITests */,
+				49EB45812B69967800F89C0D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		49EB45812B69967800F89C0D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				49EB45802B69967800F89C0D /* Canary.app */,
+				49EB45902B69967900F89C0D /* CanaryTests.xctest */,
+				49EB459A2B69967900F89C0D /* CanaryUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		49EB45822B69967800F89C0D /* Canary */ = {
+			isa = PBXGroup;
+			children = (
+				49C546A32BC6D24C00A980B1 /* Views */,
+				49C29E9B2B69A1BA0044F87C /* Info.plist */,
+				49EB45832B69967800F89C0D /* CanaryApp.swift */,
+				493053642BB65FC10090BDF1 /* DexcomAPI.swift */,
+				49EB45852B69967800F89C0D /* ContentView.swift */,
+				49EB45872B69967800F89C0D /* Assets.xcassets */,
+				49EB45892B69967800F89C0D /* Preview Content */,
+				49C29E992B699A130044F87C /* BluetoothManager.swift */,
+				49AB52022B716D70002531A8 /* DataManager.swift */,
+				49AB52042B71AA8A002531A8 /* LogManager.swift */,
+				49AB52082B7284D4002531A8 /* Utils.swift */,
+				491A9D5E2BC4E165000BE90B /* KeychainSwift.swift */,
+				49073F312BFFCE2E002CE9D4 /* UserData.xcdatamodeld */,
+				49073F382BFFD023002CE9D4 /* PersistenceController.swift */,
+				49E763552C002F3400FF1B9F /* DataFetchHelpers.swift */,
+			);
+			path = Canary;
+			sourceTree = "<group>";
+		};
+		49EB45892B69967800F89C0D /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				49EB458A2B69967800F89C0D /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		49EB45932B69967900F89C0D /* CanaryTests */ = {
+			isa = PBXGroup;
+			children = (
+				49EB45942B69967900F89C0D /* CanaryTests.swift */,
+			);
+			path = CanaryTests;
+			sourceTree = "<group>";
+		};
+		49EB459D2B69967900F89C0D /* CanaryUITests */ = {
+			isa = PBXGroup;
+			children = (
+				49EB459E2B69967900F89C0D /* CanaryUITests.swift */,
+				49EB45A02B69967900F89C0D /* CanaryUITestsLaunchTests.swift */,
+			);
+			path = CanaryUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		49EB457F2B69967800F89C0D /* Canary */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49EB45A42B69967900F89C0D /* Build configuration list for PBXNativeTarget "Canary" */;
+			buildPhases = (
+				49EB457C2B69967800F89C0D /* Sources */,
+				49EB457D2B69967800F89C0D /* Frameworks */,
+				49EB457E2B69967800F89C0D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Canary;
+			productName = Canary;
+			productReference = 49EB45802B69967800F89C0D /* Canary.app */;
+			productType = "com.apple.product-type.application";
+		};
+		49EB458F2B69967900F89C0D /* CanaryTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49EB45A72B69967900F89C0D /* Build configuration list for PBXNativeTarget "CanaryTests" */;
+			buildPhases = (
+				49EB458C2B69967900F89C0D /* Sources */,
+				49EB458D2B69967900F89C0D /* Frameworks */,
+				49EB458E2B69967900F89C0D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				49EB45922B69967900F89C0D /* PBXTargetDependency */,
+			);
+			name = CanaryTests;
+			productName = CanaryTests;
+			productReference = 49EB45902B69967900F89C0D /* CanaryTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		49EB45992B69967900F89C0D /* CanaryUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49EB45AA2B69967900F89C0D /* Build configuration list for PBXNativeTarget "CanaryUITests" */;
+			buildPhases = (
+				49EB45962B69967900F89C0D /* Sources */,
+				49EB45972B69967900F89C0D /* Frameworks */,
+				49EB45982B69967900F89C0D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				49EB459C2B69967900F89C0D /* PBXTargetDependency */,
+			);
+			name = CanaryUITests;
+			productName = CanaryUITests;
+			productReference = 49EB459A2B69967900F89C0D /* CanaryUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		49EB45782B69967800F89C0D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					49EB457F2B69967800F89C0D = {
+						CreatedOnToolsVersion = 15.0.1;
+					};
+					49EB458F2B69967900F89C0D = {
+						CreatedOnToolsVersion = 15.0.1;
+						TestTargetID = 49EB457F2B69967800F89C0D;
+					};
+					49EB45992B69967900F89C0D = {
+						CreatedOnToolsVersion = 15.0.1;
+						TestTargetID = 49EB457F2B69967800F89C0D;
+					};
+				};
+			};
+			buildConfigurationList = 49EB457B2B69967800F89C0D /* Build configuration list for PBXProject "Canary" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 49EB45772B69967800F89C0D;
+			productRefGroup = 49EB45812B69967800F89C0D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				49EB457F2B69967800F89C0D /* Canary */,
+				49EB458F2B69967900F89C0D /* CanaryTests */,
+				49EB45992B69967900F89C0D /* CanaryUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		49EB457E2B69967800F89C0D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49EB458B2B69967800F89C0D /* Preview Assets.xcassets in Resources */,
+				49EB45882B69967800F89C0D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49EB458E2B69967900F89C0D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49EB45982B69967900F89C0D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		49EB457C2B69967800F89C0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49073F332BFFCE2E002CE9D4 /* UserData.xcdatamodeld in Sources */,
+				49EB45862B69967800F89C0D /* ContentView.swift in Sources */,
+				49E763542C002B3E00FF1B9F /* WatchDataLogView.swift in Sources */,
+				49C546AB2BC6D57700A980B1 /* LogView.swift in Sources */,
+				49AB52052B71AA8A002531A8 /* LogManager.swift in Sources */,
+				49AB52092B7284D4002531A8 /* Utils.swift in Sources */,
+				49C546A72BC6D36400A980B1 /* HomeView.swift in Sources */,
+				49C546A52BC6D27E00A980B1 /* SettingsView.swift in Sources */,
+				49E763562C002F3400FF1B9F /* DataFetchHelpers.swift in Sources */,
+				49C546AD2BC8BE1800A980B1 /* AlertsView.swift in Sources */,
+				493053652BB65FC10090BDF1 /* DexcomAPI.swift in Sources */,
+				49AB52032B716D70002531A8 /* DataManager.swift in Sources */,
+				49C29E9A2B699A130044F87C /* BluetoothManager.swift in Sources */,
+				49EB45842B69967800F89C0D /* CanaryApp.swift in Sources */,
+				491A9D5F2BC4E165000BE90B /* KeychainSwift.swift in Sources */,
+				49073F392BFFD023002CE9D4 /* PersistenceController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49EB458C2B69967900F89C0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49EB45952B69967900F89C0D /* CanaryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49EB45962B69967900F89C0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49EB459F2B69967900F89C0D /* CanaryUITests.swift in Sources */,
+				49EB45A12B69967900F89C0D /* CanaryUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		49EB45922B69967900F89C0D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 49EB457F2B69967800F89C0D /* Canary */;
+			targetProxy = 49EB45912B69967900F89C0D /* PBXContainerItemProxy */;
+		};
+		49EB459C2B69967900F89C0D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 49EB457F2B69967800F89C0D /* Canary */;
+			targetProxy = 49EB459B2B69967900F89C0D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		49EB45A22B69967900F89C0D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This app needs Bluetooth access to connect to your Canary watch.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "This app needs Bluetooth access to connect to your Canary watch.";
+				INFOPLIST_KEY_NSBluetoothWhileInUseUsageDescription = "This app needs Bluetooth access to connect to your Canary watch.";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		49EB45A32B69967900F89C0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "This app needs Bluetooth access to connect to your Canary watch.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "This app needs Bluetooth access to connect to your Canary watch.";
+				INFOPLIST_KEY_NSBluetoothWhileInUseUsageDescription = "This app needs Bluetooth access to connect to your Canary watch.";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		49EB45A52B69967900F89C0D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Canary/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Canary/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Canary;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Canary uses Bluetooth Low Energy to connect to the Canary watch.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "This app uses Bluetooth to communicate with your Canary watch.";
+				INFOPLIST_KEY_NSBluetoothWhileInUseUsageDescription = "Canary uses Bluetooth Low Energy to connect to the Canary watch.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = NO;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.canary;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		49EB45A62B69967900F89C0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Canary/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Canary/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Canary;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Canary uses Bluetooth Low Energy to connect to the Canary watch.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "This app uses Bluetooth to communicate with your Canary watch.";
+				INFOPLIST_KEY_NSBluetoothWhileInUseUsageDescription = "Canary uses Bluetooth Low Energy to connect to the Canary watch.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = NO;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.canary;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		49EB45A82B69967900F89C0D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.canaryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Canary.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Canary";
+			};
+			name = Debug;
+		};
+		49EB45A92B69967900F89C0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.canaryTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Canary.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Canary";
+			};
+			name = Release;
+		};
+		49EB45AB2B69967900F89C0D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.canaryUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Canary;
+			};
+			name = Debug;
+		};
+		49EB45AC2B69967900F89C0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.canaryUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Canary;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		49EB457B2B69967800F89C0D /* Build configuration list for PBXProject "Canary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				49EB45A22B69967900F89C0D /* Debug */,
+				49EB45A32B69967900F89C0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		49EB45A42B69967900F89C0D /* Build configuration list for PBXNativeTarget "Canary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				49EB45A52B69967900F89C0D /* Debug */,
+				49EB45A62B69967900F89C0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		49EB45A72B69967900F89C0D /* Build configuration list for PBXNativeTarget "CanaryTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				49EB45A82B69967900F89C0D /* Debug */,
+				49EB45A92B69967900F89C0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		49EB45AA2B69967900F89C0D /* Build configuration list for PBXNativeTarget "CanaryUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				49EB45AB2B69967900F89C0D /* Debug */,
+				49EB45AC2B69967900F89C0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		49073F312BFFCE2E002CE9D4 /* UserData.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				49073F322BFFCE2E002CE9D4 /* UserData.xcdatamodel */,
+			);
+			currentVersion = 49073F322BFFCE2E002CE9D4 /* UserData.xcdatamodel */;
+			path = UserData.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = 49EB45782B69967800F89C0D /* Project object */;
+}

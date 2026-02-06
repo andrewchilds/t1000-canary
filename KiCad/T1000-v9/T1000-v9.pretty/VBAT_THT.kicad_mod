@@ -1,0 +1,238 @@
+(footprint "VBAT_THT"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "JST PH series connector, S2B-PH-SM4-TB (http://www.jst-mfg.com/product/pdf/eng/ePH.pdf)")
+	(tags "connector JST PH horizontal")
+	(property "Reference" "REF**"
+		(at -1.75 -0.5 0)
+		(layer "F.SilkS" knockout)
+		(uuid "6b51c28e-5649-4717-938d-e18b84377662")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "VBAT_THT"
+		(at 0.010877 4.594845 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56276f8f-6a93-4101-b9e7-61eaaa3dad56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8371cbf9-0539-4f9b-9528-40e913a5a7fd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0c2dcea9-5039-46f7-a23a-6ff44c333dbc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94e47a31-6ed0-43df-b974-24d2d7049bc4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.5 0.25)
+		(end -0.25 0.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "458ce1af-549f-4afa-8d92-db4fd8428902")
+	)
+	(fp_line
+		(start -3.5 2.25)
+		(end -3.5 0.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "fdfa166f-35f8-4844-8af1-18c067f7bae6")
+	)
+	(fp_line
+		(start -0.25 -2.25)
+		(end 1.75 -2.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "feb6d483-10f7-40c6-8833-cadf2162c5d6")
+	)
+	(fp_line
+		(start -0.25 0.25)
+		(end -0.25 -2.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "74f11414-ea23-4f96-bb00-d9e4f0c6de63")
+	)
+	(fp_line
+		(start 0 0.25)
+		(end 0 2.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "bb8c8628-fb2d-4370-b3a1-05720698a595")
+	)
+	(fp_line
+		(start 0 2.25)
+		(end -3.5 2.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "720e06c4-89be-468e-b50a-62eb6140ff93")
+	)
+	(fp_line
+		(start 1.75 -2.25)
+		(end 1.75 0.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "89425dca-e130-436a-9449-87213c165ff5")
+	)
+	(fp_line
+		(start 1.75 0.25)
+		(end 0 0.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "8cdf9772-cf74-4855-9625-55d68979f4da")
+	)
+	(fp_text user "-"
+		(at 0.015535 0.881184 0)
+		(unlocked yes)
+		(layer "B.SilkS")
+		(uuid "a37ea926-3243-4998-89d5-80c6e743eac9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "+"
+		(at -1.25 1.732357 0)
+		(unlocked yes)
+		(layer "B.SilkS")
+		(uuid "efb01294-9d46-489d-88d8-2fd99bd97a0e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "-"
+		(at 0.015535 0.881184 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "537cae77-d1fc-4197-8696-c71615d9774d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "+"
+		(at -1.25 1.735614 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fe86cca6-f257-4b3c-bebd-2f6175698751")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.129144 2.86791 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "63133539-4dce-486e-8f8a-1e8e0a6c3348")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at -2.5 1.25 90)
+		(size 1.5 2)
+		(drill 0.8
+			(offset 0 0.25)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers yes)
+		(roundrect_rratio 0.1785714286)
+		(uuid "c601bf79-86aa-4fe3-95e8-c9adc2269254")
+	)
+	(pad "2" thru_hole roundrect
+		(at 0.75 -1.25)
+		(size 1.5 2)
+		(drill 0.8
+			(offset 0 0.25)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers yes)
+		(roundrect_rratio 0.1785714286)
+		(uuid "98a48eef-0633-4e53-b6e9-e3edc1cea1a7")
+	)
+)

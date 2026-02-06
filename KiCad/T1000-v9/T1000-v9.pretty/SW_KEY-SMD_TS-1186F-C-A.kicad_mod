@@ -1,0 +1,281 @@
+(footprint "SW_KEY-SMD_TS-1186F-C-A"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.005026 -3.061064 0)
+		(layer "F.SilkS")
+		(uuid "b629e283-fea3-4151-b31a-a973ea57ccf6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_KEY-SMD_TS-1186F-C-A"
+		(at -0.027787 2.097921 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e7ef847f-f654-4078-83f6-285bf0bfa82b")
+		(effects
+			(font
+				(size 0.2 0.2)
+				(thickness 0.02)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98ca198c-e1f3-4d7e-af20-08ba47681c2b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "142b4a10-e1d0-4786-b8ec-ced4183adcea")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f98fe8b-0c01-4657-bbab-12d9d9a21579")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.78 -1.53)
+		(end -1.78 -1.43)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5922b2ea-4c0a-4ebf-b8dd-909c940b4237")
+	)
+	(fp_line
+		(start -1.78 -0.07)
+		(end -1.78 0.07)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ab901423-d0da-4dd7-a493-23ccfd089e14")
+	)
+	(fp_line
+		(start -1.78 1.43)
+		(end -1.78 1.52)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1bbf1f8b-3c63-4d43-8f3c-a1858b2f54c9")
+	)
+	(fp_line
+		(start -1.78 1.52)
+		(end 1.78 1.52)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d3e0bb5f-8442-4b43-8a3d-3dbd8fcaf60b")
+	)
+	(fp_line
+		(start -0.8 -2.29)
+		(end -0.8 -1.53)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ebeca66-a762-4e2c-a7c4-5762611f1bd0")
+	)
+	(fp_line
+		(start 0.8 -2.29)
+		(end -0.8 -2.29)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "133712aa-042b-4d2a-b839-d17fa4edfe9e")
+	)
+	(fp_line
+		(start 0.8 -2.29)
+		(end 0.8 -1.53)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "605d61f7-868d-4afe-b220-b87e99cbe125")
+	)
+	(fp_line
+		(start 1.78 -1.53)
+		(end -1.78 -1.53)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ab018988-d15b-4272-a739-fb6fdbf1fd40")
+	)
+	(fp_line
+		(start 1.78 -1.43)
+		(end 1.78 -1.53)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ad092da-85bc-4ab1-b8d0-78ec5b1e5416")
+	)
+	(fp_line
+		(start 1.78 0.07)
+		(end 1.78 -0.07)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "87349649-4e44-42af-adad-0be49765acea")
+	)
+	(fp_line
+		(start 1.78 1.52)
+		(end 1.78 1.43)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0b4ae44f-802f-42d7-aa7c-d1bce4e93d2d")
+	)
+	(fp_poly
+		(pts
+			(xy -2.251048 -1.315887) (xy -2.498943 -1.79981) (xy -2.027235 -1.79981)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "9278b6e8-5255-49c8-a332-1fc8a4aa02cf")
+	)
+	(fp_circle
+		(center 0 -0.9)
+		(end 0.15 -0.9)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill none)
+		(layer "Cmts.User")
+		(uuid "2cd94186-096e-452c-9910-8023d38ffea6")
+	)
+	(fp_circle
+		(center 0 0.9)
+		(end 0.15 0.9)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill none)
+		(layer "Cmts.User")
+		(uuid "baa528e1-db1c-47b3-ab96-6efa3cb5c77a")
+	)
+	(fp_rect
+		(start -2.820385 -2.556408)
+		(end 2.778703 1.833944)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "280bc850-b31b-469b-b7eb-893a564266cc")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "83e893a6-9e6e-47b9-9181-4363326e1b3f")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.05)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -0.9)
+		(size 0.8 0.8)
+		(drill 0.8)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "26249276-d701-40d9-94b8-7144aa7b6240")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0.9)
+		(size 0.8 0.8)
+		(drill 0.8)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "9af41ca7-3dfc-4449-97f2-a6117810e313")
+	)
+	(pad "1" smd rect
+		(at -2 -0.75)
+		(size 1.2 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "4ab47e71-6f5b-4ff6-9448-40c85cfe444b")
+	)
+	(pad "2" smd rect
+		(at 2 -0.75)
+		(size 1.2 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "28b167cd-b823-444f-9b92-93cf7ed70cf9")
+	)
+	(pad "3" smd rect
+		(at -2 0.75)
+		(size 1.2 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "e7e893bb-93af-4f40-be36-05452f655fd2")
+	)
+	(pad "4" smd rect
+		(at 2 0.75)
+		(size 1.2 0.9)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(uuid "f009adbf-3814-482c-beaf-e6beb58d4a2a")
+	)
+	(model "/path/to/T1000-parts/Switches/TS-1186F-B-A/KEY-SMD_TS-1186F-C-A.step"
+		(offset
+			(xyz 0 0.4 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
